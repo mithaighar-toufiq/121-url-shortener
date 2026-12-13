@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#121 URL Shortener — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg width="60" height="60" viewBox="0 0 64 64"><circle cx="24" cy="40" r="13" fill="none" stroke="#f2b33d" stroke-width="6"/><circle cx="42" cy="24" r="13" fill="none" stroke="#e8f3f1" stroke-width="6"/></svg>
+<div><span class="badge">#121 · Intermediate</span><h1>URL Shortener</h1><div>Short codes that resolve inside this page via hash routing.</div></div>
+</header>
+<main>
+<p class="note"><b>Honest limit:</b> these short links work <b>only locally</b> — in this file, in this browser, where the mapping is stored. They are not public internet links and will not work for anyone else or on another device.</p>
+<section class="panel"><h2>Shorten a URL</h2>
+<form id="form" novalidate>
+<label>Long URL <input id="url" placeholder="https://example.com/some/long/page"></label>
+<label>Custom code (optional, 3–16 letters/numbers/-/_) <input id="custom" placeholder="my-link"></label>
+<div class="err" id="err"></div><div class="ok" id="ok"></div>
+<button type="submit">Create short link</button>
+</form></section>
+<section class="panel"><h2>Your links</h2>
+<input id="search" type="search" placeholder="Search code or URL…" aria-label="Search links">
+<div id="list" style="margin-top:12px"></div>
+</section>
+<section class="panel"><h2>How resolving works</h2>
+<p>Opening this page with <code>#/go/CODE</code> in the address bar looks the code up in localStorage, counts a click, shows a redirect screen, then sends you to the stored URL. Try the <b>Open</b> button on any link.</p>
+</section>
+</main>
+<div id="redirect"><div><h2 id="rTitle">Redirecting…</h2><p id="rText"></p><button id="rCancel" class="ghost">Cancel</button></div></div>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
